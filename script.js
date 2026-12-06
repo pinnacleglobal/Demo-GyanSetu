@@ -120,11 +120,11 @@ function initDemoPortal() {
     setupDateSheet();
     renderResult();
     setupSendScreenshotButtons();
-    showView('view-dashboard');
 }
 
 function loginDemo() {
     document.getElementById("loginBox").style.display = "none";
+    document.getElementById("installBtn").style.display = "none";
     document.getElementById("portal").style.display = "block";
     document.getElementById("notifIcon").style.display = "block";
     showView('view-dashboard');
@@ -134,6 +134,9 @@ function logoutDemo() {
     document.getElementById("portal").style.display = "none";
     document.getElementById("notifIcon").style.display = "none";
     document.getElementById("loginBox").style.display = "block";
+    if (deferredPrompt) {
+        document.getElementById("installBtn").style.display = "block";
+    }
 }
 
 // ==========================================
@@ -363,7 +366,9 @@ function showNotification() {
 window.addEventListener('beforeinstallprompt', (e) => {
     e.preventDefault();
     deferredPrompt = e;
-    document.getElementById("installBtn").style.display = "block";
+    if (document.getElementById("portal").style.display === "none") {
+        document.getElementById("installBtn").style.display = "block";
+    }
 });
 
 document.getElementById("installBtn").onclick = async () => {
