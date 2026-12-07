@@ -12,7 +12,7 @@ const demoStudent = {
     photo: "images/stu.jpg"
 };
 
-const demoNotice = "Dear Parents,\n\n1. Parent-Teacher Meeting (PTM) will be held this Saturday from 9:00 AM to 12:00 PM.\n2. Half-Yearly Examination Admit Cards can be collected from the school office after clearing pending fee dues.";
+const demoNotice = "Dear Parents,\n\n1. Parent-Teacher Meeting (PTM) will be held this Saturday from 9:00 AM to 12:00 PM.\n2. Half-Yearly Examination Admit Cards can be collected from the school office.";
 
 const demoFeeStructure = {
     monthlyTuition: 1800,
@@ -21,24 +21,24 @@ const demoFeeStructure = {
     transportMonths: 11,
     examFee: 1000,
     prevRemain: 0,
-    discount: 200 // ₹200/month sibling/merit discount
+    discount: 0 // ₹200/month sibling/merit discount
 };
 
 const demoPaidFees = [
     {
         date: "12-Apr-2026",
-        slip: "REC-0112",
+        slip: "0112",
         amount: 8000,
         type: "Monthly Fees",
         session: "2026-27",
         tuitionM: "Apr, May, Jun",
         transM: "Apr, May",
-        examM: "Half Yearly",
-        mode: "UPI / Online"
+        examM: "Aug",
+        mode: "Online"
     },
     {
         date: "15-Jul-2026",
-        slip: "REC-0489",
+        slip: "0489",
         amount: 7500,
         type: "Monthly Fees",
         session: "2026-27",
@@ -49,26 +49,26 @@ const demoPaidFees = [
     },
     {
         date: "10-Oct-2026",
-        slip: "REC-0834",
+        slip: "0834",
         amount: 5000,
         type: "Monthly Fees",
         session: "2026-27",
         tuitionM: "Oct, Nov",
         transM: "Oct, Nov",
         examM: "-",
-        mode: "Bank Transfer"
+        mode: "Online"
     }
 ];
 
 const demoAttendance = [
-    { month: "April", status: "22 / 24 Days" },
-    { month: "May", status: "20 / 21 Days" },
-    { month: "June", status: "Summer Break" },
-    { month: "July", status: "24 / 26 Days" },
-    { month: "August", status: "21 / 23 Days" },
-    { month: "September", status: "23 / 24 Days" },
-    { month: "October", status: "19 / 20 Days" },
-    { month: "November", status: "22 / 22 Days" },
+    { month: "April", status: "22" },
+    { month: "May", status: "20" },
+    { month: "June", status: "0" },
+    { month: "July", status: "24" },
+    { month: "August", status: "21" },
+    { month: "September", status: "23" },
+    { month: "October", status: "19" },
+    { month: "November", status: "22" },
     { month: "December", status: "-" },
     { month: "January", status: "-" },
     { month: "February", status: "-" },
@@ -78,8 +78,8 @@ const demoAttendance = [
 const demoDateSheet = {
     examTitle: "Half Yearly Examination (2026-27)",
     minor: [
-        { date: "14-Sep-2026", subject: "Computer Applications" },
-        { date: "15-Sep-2026", subject: "General Knowledge & Moral Science" }
+        { date: "14-Sep-2026", subject: "Moral Values" },
+        { date: "15-Sep-2026", subject: "General Knowledge" }
     ],
     major: [
         { date: "17-Sep-2026", subject: "Mathematics" },
@@ -87,7 +87,7 @@ const demoDateSheet = {
         { date: "21-Sep-2026", subject: "English" },
         { date: "23-Sep-2026", subject: "Social Science" },
         { date: "25-Sep-2026", subject: "Hindi" },
-        { date: "28-Sep-2026", subject: "Sanskrit" }
+        { date: "28-Sep-2026", subject: "Computer" }
     ]
 };
 
